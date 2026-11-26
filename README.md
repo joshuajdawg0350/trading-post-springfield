@@ -14,4 +14,4 @@ No ads. We never sell your information.
 
 **No fancy logos. Just quality products.**
 
-© J-Dawgs Industries
+© J-Dawgs Industries LLC
